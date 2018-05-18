@@ -11,3 +11,5 @@ Tuesday 15 (*) - Todays goal we wanted to make the code and started planning the
 Wednesday 16 (*) - Todays main goal was to finalize the main part of the code and create a design that can allow the Edison robot to detect things that are infront of it. We created 2 arms that are attatched to the front of the Edison robot that bend (Because of the rubberbands) and hit the sensor on top when the robot hits an object.
 
 Thursday 17 (*) - Todays main goal was to troubleshoot the errors in our code and try to make the robot respond more successfully in responding to the objects it may encounter.
+
+Friday 18 () - Todays main goal is to implement the new robot wheels we got to try and fix the issue where a piece of the robot would rub against the floor and stop it from moving properly. so we are going to use the bigger wheels to provide better hight so that the piece wont interfere with the floor.
