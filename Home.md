@@ -15,3 +15,5 @@ Thursday 17 (*) - Todays main goal was to troubleshoot the errors in our code an
 Friday 18 (*) - Todays main goal is to implement the new robot wheels we got to try and fix the issue where a piece of the robot would rub against the floor and stop it from moving properly. so we are going to use the bigger wheels to provide better hight so that the piece wont interfere with the floor.
 
 Monday 21 (*) - Todays main goal is to use Ryan's mirror so whenever the robot hit something the censor would be triggered. And we are also going to fix an error in our code that whenever a turn is signaled the robot would turn twice. 
+
+Tuesday 22 (*) - Todays main goal is to make a design to hold the mirrors on the robot. And fix the delay of time when it senses an object.
