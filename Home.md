@@ -17,3 +17,5 @@ Friday 18 (*) - Todays main goal is to implement the new robot wheels we got to 
 Monday 21 (*) - Todays main goal is to use Ryan's mirror so whenever the robot hit something the censor would be triggered. And we are also going to fix an error in our code that whenever a turn is signaled the robot would turn twice. 
 
 Tuesday 22 (*) - Todays main goal is to use Ryan's mirror
+
+Friday 25 (*) - Todays main goal is to assemble the lego mindstorm robot and work on code for the robot to have it maneuver successfully in the room.
