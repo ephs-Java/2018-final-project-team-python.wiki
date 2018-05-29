@@ -20,4 +20,4 @@ Tuesday 22 (*) - Todays main goal is to use Ryan's mirror
 
 Friday 25 (*) - Todays main goal is to assemble the lego Mindstorm robot and work on code for the robot to have it maneuver successfully in the room.
 
-Tuesday 29 (*) - Todays main goal is to continue to assemble the lego Mindstorm robot. And finalize code to have the robot run successfully through the classroom. Robot continues to drive forward and when it hits an object in front of it tuns 90 degrees counterclockwise. 
+Tuesday 29 (*) - Todays main goal is to continue to assemble the lego Mindstorm robot. And finalize code to have the robot run successfully through the classroom. we want the Robot to drive forward untill it hits an object in front of it tuns 90 degrees counterclockwise. We also need one more wheel for our robot.
